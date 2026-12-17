@@ -1,0 +1,5242 @@
+[
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 10,
+    "accuracy": 0.5055555555555555,
+    "queries": [
+      123,
+      1105,
+      127,
+      936,
+      628,
+      620,
+      1000,
+      135,
+      289,
+      1230
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 15,
+    "accuracy": 0.6388888888888888,
+    "queries": [
+      1111,
+      631,
+      939,
+      129,
+      622
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 20,
+    "accuracy": 0.7388888888888889,
+    "queries": [
+      1400,
+      137,
+      756,
+      1094,
+      1057
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 25,
+    "accuracy": 0.7361111111111112,
+    "queries": [
+      717,
+      1204,
+      646,
+      531,
+      263
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 30,
+    "accuracy": 0.7666666666666667,
+    "queries": [
+      783,
+      327,
+      648,
+      637,
+      1180
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 35,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      237,
+      1233,
+      1188,
+      396,
+      907
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 40,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      1284,
+      1120,
+      639,
+      1391,
+      973
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 45,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      61,
+      712,
+      784,
+      1066,
+      220
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 42,
+    "budget": 50,
+    "accuracy": 0.875,
+    "queries": [
+      1302,
+      527,
+      464,
+      583,
+      1385
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 10,
+    "accuracy": 0.5055555555555555,
+    "queries": [
+      123,
+      1105,
+      127,
+      936,
+      628,
+      620,
+      1000,
+      135,
+      289,
+      1230
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 15,
+    "accuracy": 0.7472222222222222,
+    "queries": [
+      342,
+      200,
+      895,
+      183,
+      493
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 20,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      874,
+      480,
+      343,
+      16,
+      163
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 25,
+    "accuracy": 0.8972222222222223,
+    "queries": [
+      968,
+      1325,
+      1266,
+      1194,
+      346
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 30,
+    "accuracy": 0.9194444444444444,
+    "queries": [
+      860,
+      856,
+      434,
+      885,
+      539
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 35,
+    "accuracy": 0.925,
+    "queries": [
+      1307,
+      1239,
+      832,
+      499,
+      1118
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 40,
+    "accuracy": 0.9361111111111111,
+    "queries": [
+      253,
+      659,
+      50,
+      1418,
+      1075
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 45,
+    "accuracy": 0.9388888888888889,
+    "queries": [
+      970,
+      1232,
+      542,
+      690,
+      1334
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Margin",
+    "seed": 42,
+    "budget": 50,
+    "accuracy": 0.9472222222222222,
+    "queries": [
+      481,
+      1322,
+      1006,
+      1178,
+      254
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 10,
+    "accuracy": 0.5055555555555555,
+    "queries": [
+      123,
+      1105,
+      127,
+      936,
+      628,
+      620,
+      1000,
+      135,
+      289,
+      1230
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 15,
+    "accuracy": 0.6222222222222222,
+    "queries": [
+      448,
+      16,
+      702,
+      671,
+      157
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 20,
+    "accuracy": 0.8027777777777778,
+    "queries": [
+      1069,
+      217,
+      1059,
+      169,
+      555
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 25,
+    "accuracy": 0.8305555555555556,
+    "queries": [
+      1419,
+      1249,
+      537,
+      1118,
+      79
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 30,
+    "accuracy": 0.7777777777777778,
+    "queries": [
+      12,
+      386,
+      323,
+      125,
+      434
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 35,
+    "accuracy": 0.7833333333333333,
+    "queries": [
+      130,
+      196,
+      604,
+      741,
+      718
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 40,
+    "accuracy": 0.7833333333333333,
+    "queries": [
+      468,
+      1098,
+      1298,
+      984,
+      1351
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 45,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      789,
+      73,
+      1406,
+      487,
+      48
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 42,
+    "budget": 50,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      107,
+      472,
+      64,
+      496,
+      117
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 10,
+    "accuracy": 0.5055555555555555,
+    "queries": [
+      123,
+      1105,
+      127,
+      936,
+      628,
+      620,
+      1000,
+      135,
+      289,
+      1230
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 15,
+    "accuracy": 0.7027777777777777,
+    "queries": [
+      417,
+      780,
+      268,
+      23,
+      389
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 20,
+    "accuracy": 0.7277777777777777,
+    "queries": [
+      1028,
+      1057,
+      32,
+      56,
+      73
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 25,
+    "accuracy": 0.8333333333333334,
+    "queries": [
+      1268,
+      1291,
+      925,
+      586,
+      326
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 30,
+    "accuracy": 0.85,
+    "queries": [
+      810,
+      1076,
+      19,
+      1241,
+      901
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 35,
+    "accuracy": 0.8472222222222222,
+    "queries": [
+      407,
+      662,
+      386,
+      1372,
+      196
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 40,
+    "accuracy": 0.8555555555555555,
+    "queries": [
+      441,
+      1151,
+      164,
+      393,
+      299
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 45,
+    "accuracy": 0.8666666666666667,
+    "queries": [
+      959,
+      567,
+      1047,
+      1042,
+      594
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 42,
+    "budget": 50,
+    "accuracy": 0.9027777777777778,
+    "queries": [
+      880,
+      1031,
+      3,
+      585,
+      172
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 10,
+    "accuracy": 0.7527777777777778,
+    "queries": [
+      893,
+      1283,
+      1111,
+      1195,
+      828,
+      431,
+      1349,
+      79,
+      323,
+      978
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 15,
+    "accuracy": 0.8083333333333333,
+    "queries": [
+      895,
+      980,
+      1354,
+      829,
+      1288
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 20,
+    "accuracy": 0.8972222222222223,
+    "queries": [
+      7,
+      406,
+      427,
+      1309,
+      1251
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 25,
+    "accuracy": 0.925,
+    "queries": [
+      435,
+      490,
+      170,
+      1168,
+      667
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 30,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      635,
+      683,
+      791,
+      833,
+      721
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 35,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      487,
+      665,
+      1003,
+      1420,
+      890
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 40,
+    "accuracy": 0.9388888888888889,
+    "queries": [
+      162,
+      51,
+      633,
+      62,
+      875
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 45,
+    "accuracy": 0.9333333333333333,
+    "queries": [
+      629,
+      1157,
+      905,
+      1315,
+      1180
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 7,
+    "budget": 50,
+    "accuracy": 0.9333333333333333,
+    "queries": [
+      1424,
+      350,
+      139,
+      17,
+      273
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 10,
+    "accuracy": 0.7527777777777778,
+    "queries": [
+      893,
+      1283,
+      1111,
+      1195,
+      828,
+      431,
+      1349,
+      79,
+      323,
+      978
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 15,
+    "accuracy": 0.8833333333333333,
+    "queries": [
+      1152,
+      1381,
+      61,
+      643,
+      451
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 20,
+    "accuracy": 0.9361111111111111,
+    "queries": [
+      108,
+      695,
+      887,
+      1348,
+      562
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 25,
+    "accuracy": 0.9222222222222223,
+    "queries": [
+      994,
+      209,
+      755,
+      859,
+      430
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 30,
+    "accuracy": 0.9472222222222222,
+    "queries": [
+      223,
+      556,
+      1084,
+      1377,
+      1425
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 35,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      1232,
+      1418,
+      435,
+      499,
+      263
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 40,
+    "accuracy": 0.9555555555555556,
+    "queries": [
+      812,
+      8,
+      26,
+      578,
+      790
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 45,
+    "accuracy": 0.9694444444444444,
+    "queries": [
+      783,
+      408,
+      145,
+      745,
+      514
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Margin",
+    "seed": 7,
+    "budget": 50,
+    "accuracy": 0.9638888888888889,
+    "queries": [
+      324,
+      692,
+      296,
+      1138,
+      1081
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 10,
+    "accuracy": 0.7527777777777778,
+    "queries": [
+      893,
+      1283,
+      1111,
+      1195,
+      828,
+      431,
+      1349,
+      79,
+      323,
+      978
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 15,
+    "accuracy": 0.7555555555555555,
+    "queries": [
+      1028,
+      1068,
+      41,
+      2,
+      38
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 20,
+    "accuracy": 0.8388888888888889,
+    "queries": [
+      832,
+      358,
+      540,
+      1423,
+      1435
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 25,
+    "accuracy": 0.9083333333333333,
+    "queries": [
+      64,
+      487,
+      849,
+      465,
+      1328
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 30,
+    "accuracy": 0.9361111111111111,
+    "queries": [
+      246,
+      1361,
+      790,
+      157,
+      1335
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 35,
+    "accuracy": 0.9472222222222222,
+    "queries": [
+      130,
+      351,
+      472,
+      773,
+      611
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 40,
+    "accuracy": 0.9555555555555556,
+    "queries": [
+      375,
+      914,
+      1321,
+      776,
+      804
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 45,
+    "accuracy": 0.95,
+    "queries": [
+      691,
+      1239,
+      315,
+      119,
+      77
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 7,
+    "budget": 50,
+    "accuracy": 0.9555555555555556,
+    "queries": [
+      514,
+      1222,
+      317,
+      451,
+      33
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 10,
+    "accuracy": 0.7527777777777778,
+    "queries": [
+      893,
+      1283,
+      1111,
+      1195,
+      828,
+      431,
+      1349,
+      79,
+      323,
+      978
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 15,
+    "accuracy": 0.8638888888888889,
+    "queries": [
+      390,
+      34,
+      671,
+      864,
+      925
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 20,
+    "accuracy": 0.8638888888888889,
+    "queries": [
+      830,
+      690,
+      419,
+      1303,
+      880
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 25,
+    "accuracy": 0.8833333333333333,
+    "queries": [
+      307,
+      1291,
+      164,
+      299,
+      188
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 30,
+    "accuracy": 0.9027777777777778,
+    "queries": [
+      1420,
+      1065,
+      463,
+      1105,
+      1342
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 35,
+    "accuracy": 0.9527777777777777,
+    "queries": [
+      739,
+      1300,
+      902,
+      555,
+      508
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 40,
+    "accuracy": 0.9527777777777777,
+    "queries": [
+      441,
+      130,
+      1220,
+      1268,
+      885
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 45,
+    "accuracy": 0.9555555555555556,
+    "queries": [
+      337,
+      1,
+      1413,
+      1273,
+      1230
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 7,
+    "budget": 50,
+    "accuracy": 0.9555555555555556,
+    "queries": [
+      1254,
+      472,
+      786,
+      3,
+      1139
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 10,
+    "accuracy": 0.4888888888888889,
+    "queries": [
+      22,
+      1301,
+      315,
+      479,
+      975,
+      847,
+      365,
+      252,
+      264,
+      77
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 15,
+    "accuracy": 0.6111111111111112,
+    "queries": [
+      78,
+      852,
+      21,
+      1307,
+      980
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 20,
+    "accuracy": 0.7527777777777778,
+    "queries": [
+      254,
+      650,
+      1327,
+      502,
+      1166
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 25,
+    "accuracy": 0.7583333333333333,
+    "queries": [
+      738,
+      388,
+      37,
+      1234,
+      1275
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 30,
+    "accuracy": 0.7416666666666667,
+    "queries": [
+      590,
+      308,
+      906,
+      214,
+      1064
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 35,
+    "accuracy": 0.9111111111111111,
+    "queries": [
+      1141,
+      309,
+      746,
+      1196,
+      1145
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 40,
+    "accuracy": 0.9138888888888889,
+    "queries": [
+      267,
+      835,
+      599,
+      713,
+      24
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 45,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      113,
+      1045,
+      244,
+      373,
+      1321
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 123,
+    "budget": 50,
+    "accuracy": 0.9027777777777778,
+    "queries": [
+      276,
+      1240,
+      1245,
+      319,
+      668
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 10,
+    "accuracy": 0.4888888888888889,
+    "queries": [
+      22,
+      1301,
+      315,
+      479,
+      975,
+      847,
+      365,
+      252,
+      264,
+      77
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 15,
+    "accuracy": 0.6027777777777777,
+    "queries": [
+      214,
+      519,
+      75,
+      1225,
+      424
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 20,
+    "accuracy": 0.7138888888888889,
+    "queries": [
+      344,
+      1204,
+      1220,
+      816,
+      54
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 25,
+    "accuracy": 0.8166666666666667,
+    "queries": [
+      251,
+      136,
+      1347,
+      31,
+      494
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 30,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      496,
+      1101,
+      1378,
+      1325,
+      1251
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 35,
+    "accuracy": 0.8722222222222222,
+    "queries": [
+      1051,
+      1084,
+      1022,
+      99,
+      469
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 40,
+    "accuracy": 0.9361111111111111,
+    "queries": [
+      1086,
+      382,
+      1159,
+      1298,
+      605
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 45,
+    "accuracy": 0.9527777777777777,
+    "queries": [
+      1230,
+      1166,
+      86,
+      513,
+      558
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 123,
+    "budget": 50,
+    "accuracy": 0.9472222222222222,
+    "queries": [
+      860,
+      766,
+      995,
+      387,
+      814
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 10,
+    "accuracy": 0.4888888888888889,
+    "queries": [
+      22,
+      1301,
+      315,
+      479,
+      975,
+      847,
+      365,
+      252,
+      264,
+      77
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 15,
+    "accuracy": 0.6277777777777778,
+    "queries": [
+      414,
+      692,
+      123,
+      601,
+      1100
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 20,
+    "accuracy": 0.7166666666666667,
+    "queries": [
+      845,
+      263,
+      1088,
+      337,
+      43
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 25,
+    "accuracy": 0.7361111111111112,
+    "queries": [
+      358,
+      1323,
+      217,
+      518,
+      1435
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 30,
+    "accuracy": 0.8277777777777777,
+    "queries": [
+      1312,
+      1375,
+      570,
+      1391,
+      1145
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 35,
+    "accuracy": 0.8222222222222222,
+    "queries": [
+      1127,
+      1045,
+      1236,
+      323,
+      1322
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 40,
+    "accuracy": 0.8083333333333333,
+    "queries": [
+      1328,
+      784,
+      691,
+      1251,
+      1419
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 45,
+    "accuracy": 0.8333333333333334,
+    "queries": [
+      959,
+      108,
+      544,
+      490,
+      604
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 123,
+    "budget": 50,
+    "accuracy": 0.8583333333333333,
+    "queries": [
+      1098,
+      1069,
+      624,
+      549,
+      272
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 10,
+    "accuracy": 0.4888888888888889,
+    "queries": [
+      22,
+      1301,
+      315,
+      479,
+      975,
+      847,
+      365,
+      252,
+      264,
+      77
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 15,
+    "accuracy": 0.7111111111111111,
+    "queries": [
+      34,
+      425,
+      362,
+      505,
+      971
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 20,
+    "accuracy": 0.7277777777777777,
+    "queries": [
+      496,
+      1028,
+      593,
+      570,
+      164
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 25,
+    "accuracy": 0.7833333333333333,
+    "queries": [
+      354,
+      1220,
+      268,
+      539,
+      1268
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 30,
+    "accuracy": 0.8111111111111111,
+    "queries": [
+      1031,
+      710,
+      1291,
+      407,
+      1399
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 35,
+    "accuracy": 0.825,
+    "queries": [
+      1309,
+      959,
+      19,
+      74,
+      943
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 40,
+    "accuracy": 0.85,
+    "queries": [
+      64,
+      1293,
+      507,
+      741,
+      1086
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 45,
+    "accuracy": 0.8694444444444445,
+    "queries": [
+      816,
+      1306,
+      830,
+      389,
+      1273
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 123,
+    "budget": 50,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      208,
+      544,
+      176,
+      739,
+      807
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 10,
+    "accuracy": 0.55,
+    "queries": [
+      1214,
+      1168,
+      910,
+      730,
+      386,
+      58,
+      23,
+      440,
+      251,
+      107
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 15,
+    "accuracy": 0.675,
+    "queries": [
+      915,
+      735,
+      389,
+      445,
+      1220
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 20,
+    "accuracy": 0.6694444444444444,
+    "queries": [
+      1165,
+      723,
+      933,
+      1311,
+      872
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 25,
+    "accuracy": 0.7694444444444445,
+    "queries": [
+      965,
+      1172,
+      398,
+      1342,
+      802
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 30,
+    "accuracy": 0.8166666666666667,
+    "queries": [
+      1046,
+      1095,
+      252,
+      1216,
+      48
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 35,
+    "accuracy": 0.7833333333333333,
+    "queries": [
+      429,
+      686,
+      605,
+      578,
+      116
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 40,
+    "accuracy": 0.8194444444444444,
+    "queries": [
+      961,
+      929,
+      883,
+      754,
+      367
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 45,
+    "accuracy": 0.8666666666666667,
+    "queries": [
+      1153,
+      1407,
+      543,
+      1367,
+      987
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 0,
+    "budget": 50,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      828,
+      554,
+      1256,
+      192,
+      1036
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 10,
+    "accuracy": 0.55,
+    "queries": [
+      1214,
+      1168,
+      910,
+      730,
+      386,
+      58,
+      23,
+      440,
+      251,
+      107
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 15,
+    "accuracy": 0.6916666666666667,
+    "queries": [
+      254,
+      878,
+      358,
+      417,
+      105
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 20,
+    "accuracy": 0.8833333333333333,
+    "queries": [
+      68,
+      340,
+      562,
+      946,
+      781
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 25,
+    "accuracy": 0.9388888888888889,
+    "queries": [
+      321,
+      567,
+      246,
+      1299,
+      871
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 30,
+    "accuracy": 0.9388888888888889,
+    "queries": [
+      691,
+      796,
+      867,
+      313,
+      267
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 35,
+    "accuracy": 0.9472222222222222,
+    "queries": [
+      671,
+      479,
+      43,
+      883,
+      161
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 40,
+    "accuracy": 0.9611111111111111,
+    "queries": [
+      445,
+      1421,
+      1222,
+      1395,
+      766
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 45,
+    "accuracy": 0.9611111111111111,
+    "queries": [
+      351,
+      1178,
+      1381,
+      611,
+      784
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 0,
+    "budget": 50,
+    "accuracy": 0.9694444444444444,
+    "queries": [
+      1239,
+      301,
+      832,
+      1067,
+      1375
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 10,
+    "accuracy": 0.55,
+    "queries": [
+      1214,
+      1168,
+      910,
+      730,
+      386,
+      58,
+      23,
+      440,
+      251,
+      107
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 15,
+    "accuracy": 0.5972222222222222,
+    "queries": [
+      295,
+      1411,
+      1159,
+      145,
+      662
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 20,
+    "accuracy": 0.6111111111111112,
+    "queries": [
+      816,
+      790,
+      575,
+      1335,
+      389
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 25,
+    "accuracy": 0.6333333333333333,
+    "queries": [
+      626,
+      445,
+      959,
+      463,
+      691
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 30,
+    "accuracy": 0.7166666666666667,
+    "queries": [
+      568,
+      1220,
+      292,
+      1334,
+      1230
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 35,
+    "accuracy": 0.7138888888888889,
+    "queries": [
+      414,
+      351,
+      733,
+      514,
+      1323
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 40,
+    "accuracy": 0.85,
+    "queries": [
+      1152,
+      604,
+      1070,
+      477,
+      276
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 45,
+    "accuracy": 0.8583333333333333,
+    "queries": [
+      472,
+      50,
+      60,
+      35,
+      784
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 0,
+    "budget": 50,
+    "accuracy": 0.8888888888888888,
+    "queries": [
+      130,
+      123,
+      1352,
+      108,
+      375
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 10,
+    "accuracy": 0.55,
+    "queries": [
+      1214,
+      1168,
+      910,
+      730,
+      386,
+      58,
+      23,
+      440,
+      251,
+      107
+    ],
+    "iterations": 50
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 15,
+    "accuracy": 0.6666666666666666,
+    "queries": [
+      662,
+      690,
+      19,
+      959,
+      505
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 20,
+    "accuracy": 0.7944444444444444,
+    "queries": [
+      1300,
+      1303,
+      905,
+      700,
+      880
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 25,
+    "accuracy": 0.8666666666666667,
+    "queries": [
+      563,
+      868,
+      359,
+      925,
+      533
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 30,
+    "accuracy": 0.925,
+    "queries": [
+      692,
+      164,
+      794,
+      1207,
+      1220
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 35,
+    "accuracy": 0.9583333333333334,
+    "queries": [
+      376,
+      1421,
+      611,
+      1268,
+      637
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 40,
+    "accuracy": 0.9527777777777777,
+    "queries": [
+      407,
+      1135,
+      59,
+      36,
+      443
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 45,
+    "accuracy": 0.9666666666666667,
+    "queries": [
+      390,
+      175,
+      337,
+      444,
+      156
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 0,
+    "budget": 50,
+    "accuracy": 0.9611111111111111,
+    "queries": [
+      1098,
+      679,
+      419,
+      1049,
+      318
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 10,
+    "accuracy": 0.49444444444444446,
+    "queries": [
+      448,
+      675,
+      1180,
+      49,
+      1361,
+      731,
+      206,
+      1079,
+      1360,
+      357
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 15,
+    "accuracy": 0.5666666666666667,
+    "queries": [
+      734,
+      50,
+      1083,
+      1365,
+      678
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 20,
+    "accuracy": 0.5722222222222222,
+    "queries": [
+      446,
+      606,
+      392,
+      1188,
+      1245
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 25,
+    "accuracy": 0.5777777777777777,
+    "queries": [
+      38,
+      1203,
+      123,
+      1078,
+      1240
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 30,
+    "accuracy": 0.6222222222222222,
+    "queries": [
+      434,
+      179,
+      178,
+      1127,
+      650
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 35,
+    "accuracy": 0.6416666666666667,
+    "queries": [
+      292,
+      721,
+      27,
+      1295,
+      376
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 40,
+    "accuracy": 0.7444444444444445,
+    "queries": [
+      1071,
+      168,
+      1383,
+      1408,
+      697
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 45,
+    "accuracy": 0.8222222222222222,
+    "queries": [
+      1036,
+      1323,
+      233,
+      398,
+      466
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 1,
+    "budget": 50,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      165,
+      1113,
+      654,
+      893,
+      609
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 10,
+    "accuracy": 0.49444444444444446,
+    "queries": [
+      448,
+      675,
+      1180,
+      49,
+      1361,
+      731,
+      206,
+      1079,
+      1360,
+      357
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 15,
+    "accuracy": 0.6527777777777778,
+    "queries": [
+      34,
+      393,
+      383,
+      276,
+      376
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 20,
+    "accuracy": 0.8222222222222222,
+    "queries": [
+      803,
+      533,
+      739,
+      1419,
+      353
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 25,
+    "accuracy": 0.9222222222222223,
+    "queries": [
+      949,
+      745,
+      1358,
+      28,
+      1021
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 30,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      109,
+      1016,
+      287,
+      1125,
+      558
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 35,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      281,
+      846,
+      820,
+      650,
+      597
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 40,
+    "accuracy": 0.9555555555555556,
+    "queries": [
+      1088,
+      479,
+      986,
+      193,
+      119
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 45,
+    "accuracy": 0.95,
+    "queries": [
+      826,
+      829,
+      309,
+      7,
+      578
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 1,
+    "budget": 50,
+    "accuracy": 0.9666666666666667,
+    "queries": [
+      772,
+      1110,
+      267,
+      969,
+      1222
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 10,
+    "accuracy": 0.49444444444444446,
+    "queries": [
+      448,
+      675,
+      1180,
+      49,
+      1361,
+      731,
+      206,
+      1079,
+      1360,
+      357
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 15,
+    "accuracy": 0.5777777777777777,
+    "queries": [
+      82,
+      1108,
+      1009,
+      716,
+      1327
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 20,
+    "accuracy": 0.5972222222222222,
+    "queries": [
+      838,
+      690,
+      1381,
+      955,
+      375
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 25,
+    "accuracy": 0.6388888888888888,
+    "queries": [
+      424,
+      1118,
+      1249,
+      537,
+      3
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 30,
+    "accuracy": 0.7222222222222222,
+    "queries": [
+      407,
+      472,
+      519,
+      195,
+      635
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 35,
+    "accuracy": 0.7222222222222222,
+    "queries": [
+      514,
+      414,
+      1230,
+      929,
+      1040
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 40,
+    "accuracy": 0.7361111111111112,
+    "queries": [
+      1239,
+      130,
+      883,
+      661,
+      1069
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 45,
+    "accuracy": 0.7472222222222222,
+    "queries": [
+      593,
+      258,
+      21,
+      470,
+      1329
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 1,
+    "budget": 50,
+    "accuracy": 0.8,
+    "queries": [
+      107,
+      232,
+      188,
+      1375,
+      546
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 10,
+    "accuracy": 0.49444444444444446,
+    "queries": [
+      448,
+      675,
+      1180,
+      49,
+      1361,
+      731,
+      206,
+      1079,
+      1360,
+      357
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 15,
+    "accuracy": 0.6027777777777777,
+    "queries": [
+      853,
+      19,
+      470,
+      1306,
+      970
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 20,
+    "accuracy": 0.725,
+    "queries": [
+      1102,
+      525,
+      104,
+      1072,
+      714
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 25,
+    "accuracy": 0.8194444444444444,
+    "queries": [
+      1228,
+      528,
+      54,
+      397,
+      1342
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 30,
+    "accuracy": 0.8555555555555555,
+    "queries": [
+      1076,
+      880,
+      246,
+      1028,
+      1341
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 35,
+    "accuracy": 0.8583333333333333,
+    "queries": [
+      575,
+      400,
+      34,
+      508,
+      606
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 40,
+    "accuracy": 0.8972222222222223,
+    "queries": [
+      485,
+      570,
+      33,
+      441,
+      1268
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 45,
+    "accuracy": 0.8972222222222223,
+    "queries": [
+      386,
+      1251,
+      1273,
+      1124,
+      1103
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 1,
+    "budget": 50,
+    "accuracy": 0.9111111111111111,
+    "queries": [
+      137,
+      864,
+      737,
+      371,
+      810
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 10,
+    "accuracy": 0.6666666666666666,
+    "queries": [
+      862,
+      427,
+      592,
+      156,
+      1196,
+      1166,
+      373,
+      131,
+      647,
+      480
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 15,
+    "accuracy": 0.6666666666666666,
+    "queries": [
+      429,
+      157,
+      1201,
+      375,
+      596
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 20,
+    "accuracy": 0.725,
+    "queries": [
+      1046,
+      1425,
+      1165,
+      861,
+      270
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 25,
+    "accuracy": 0.7444444444444445,
+    "queries": [
+      372,
+      808,
+      943,
+      440,
+      288
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 30,
+    "accuracy": 0.8444444444444444,
+    "queries": [
+      961,
+      1355,
+      610,
+      315,
+      912
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 35,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      546,
+      266,
+      481,
+      55,
+      562
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 40,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      1259,
+      1114,
+      1278,
+      1402,
+      460
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 45,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      996,
+      1005,
+      689,
+      151,
+      817
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 2,
+    "budget": 50,
+    "accuracy": 0.8972222222222223,
+    "queries": [
+      719,
+      1268,
+      750,
+      1222,
+      976
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 10,
+    "accuracy": 0.6666666666666666,
+    "queries": [
+      862,
+      427,
+      592,
+      156,
+      1196,
+      1166,
+      373,
+      131,
+      647,
+      480
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 15,
+    "accuracy": 0.7083333333333334,
+    "queries": [
+      562,
+      1336,
+      258,
+      179,
+      1337
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 20,
+    "accuracy": 0.8166666666666667,
+    "queries": [
+      190,
+      176,
+      1249,
+      1061,
+      775
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 25,
+    "accuracy": 0.825,
+    "queries": [
+      1067,
+      1262,
+      1010,
+      846,
+      222
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 30,
+    "accuracy": 0.8944444444444445,
+    "queries": [
+      1084,
+      1282,
+      556,
+      225,
+      264
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 35,
+    "accuracy": 0.8944444444444445,
+    "queries": [
+      64,
+      161,
+      663,
+      948,
+      965
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 40,
+    "accuracy": 0.8944444444444445,
+    "queries": [
+      296,
+      1418,
+      260,
+      847,
+      122
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 45,
+    "accuracy": 0.9027777777777778,
+    "queries": [
+      549,
+      979,
+      860,
+      804,
+      599
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Margin",
+    "seed": 2,
+    "budget": 50,
+    "accuracy": 0.9,
+    "queries": [
+      1214,
+      730,
+      540,
+      1323,
+      1423
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 10,
+    "accuracy": 0.6666666666666666,
+    "queries": [
+      862,
+      427,
+      592,
+      156,
+      1196,
+      1166,
+      373,
+      131,
+      647,
+      480
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 15,
+    "accuracy": 0.7194444444444444,
+    "queries": [
+      126,
+      598,
+      962,
+      680,
+      606
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 20,
+    "accuracy": 0.75,
+    "queries": [
+      850,
+      38,
+      986,
+      562,
+      1318
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 25,
+    "accuracy": 0.7416666666666667,
+    "queries": [
+      246,
+      258,
+      21,
+      593,
+      925
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 30,
+    "accuracy": 0.825,
+    "queries": [
+      845,
+      832,
+      692,
+      539,
+      599
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 35,
+    "accuracy": 0.8388888888888889,
+    "queries": [
+      838,
+      1421,
+      824,
+      139,
+      26
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 40,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      1328,
+      64,
+      273,
+      263,
+      1118
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 45,
+    "accuracy": 0.9111111111111111,
+    "queries": [
+      1323,
+      358,
+      112,
+      1025,
+      1358
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 2,
+    "budget": 50,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      196,
+      472,
+      514,
+      575,
+      390
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 10,
+    "accuracy": 0.6666666666666666,
+    "queries": [
+      862,
+      427,
+      592,
+      156,
+      1196,
+      1166,
+      373,
+      131,
+      647,
+      480
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 15,
+    "accuracy": 0.8,
+    "queries": [
+      702,
+      1307,
+      684,
+      29,
+      389
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 20,
+    "accuracy": 0.8194444444444444,
+    "queries": [
+      1024,
+      425,
+      268,
+      704,
+      1072
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 25,
+    "accuracy": 0.875,
+    "queries": [
+      1268,
+      164,
+      1220,
+      19,
+      817
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 30,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      419,
+      407,
+      74,
+      717,
+      880
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 35,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      186,
+      1303,
+      690,
+      804,
+      864
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 40,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      307,
+      1421,
+      496,
+      993,
+      505
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 45,
+    "accuracy": 0.9111111111111111,
+    "queries": [
+      905,
+      337,
+      446,
+      57,
+      139
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 2,
+    "budget": 50,
+    "accuracy": 0.9138888888888889,
+    "queries": [
+      1413,
+      1135,
+      714,
+      1367,
+      355
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 10,
+    "accuracy": 0.7416666666666667,
+    "queries": [
+      1148,
+      835,
+      1246,
+      256,
+      1158,
+      122,
+      56,
+      259,
+      135,
+      338
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 15,
+    "accuracy": 0.8111111111111111,
+    "queries": [
+      260,
+      1163,
+      123,
+      343,
+      263
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 20,
+    "accuracy": 0.7833333333333333,
+    "queries": [
+      893,
+      691,
+      625,
+      137,
+      481
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 25,
+    "accuracy": 0.8138888888888889,
+    "queries": [
+      46,
+      1278,
+      565,
+      165,
+      652
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 30,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      1060,
+      1375,
+      845,
+      250,
+      1087
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 35,
+    "accuracy": 0.8472222222222222,
+    "queries": [
+      425,
+      999,
+      1249,
+      1349,
+      934
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 40,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      201,
+      1283,
+      432,
+      454,
+      62
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 45,
+    "accuracy": 0.8583333333333333,
+    "queries": [
+      371,
+      279,
+      1108,
+      684,
+      42
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 3,
+    "budget": 50,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      751,
+      950,
+      875,
+      132,
+      1339
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 10,
+    "accuracy": 0.7416666666666667,
+    "queries": [
+      1148,
+      835,
+      1246,
+      256,
+      1158,
+      122,
+      56,
+      259,
+      135,
+      338
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 15,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      749,
+      1122,
+      537,
+      42,
+      222
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 20,
+    "accuracy": 0.8666666666666667,
+    "queries": [
+      578,
+      1310,
+      1385,
+      829,
+      624
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 25,
+    "accuracy": 0.925,
+    "queries": [
+      554,
+      883,
+      814,
+      1010,
+      361
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 30,
+    "accuracy": 0.9277777777777778,
+    "queries": [
+      263,
+      501,
+      451,
+      613,
+      1178
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 35,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      1426,
+      870,
+      119,
+      558,
+      1075
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 40,
+    "accuracy": 0.9361111111111111,
+    "queries": [
+      1366,
+      1162,
+      201,
+      130,
+      912
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 45,
+    "accuracy": 0.95,
+    "queries": [
+      736,
+      611,
+      445,
+      845,
+      955
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 3,
+    "budget": 50,
+    "accuracy": 0.9583333333333334,
+    "queries": [
+      479,
+      163,
+      198,
+      249,
+      1262
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 10,
+    "accuracy": 0.7416666666666667,
+    "queries": [
+      1148,
+      835,
+      1246,
+      256,
+      1158,
+      122,
+      56,
+      259,
+      135,
+      338
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 15,
+    "accuracy": 0.6833333333333333,
+    "queries": [
+      692,
+      871,
+      1163,
+      694,
+      537
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 20,
+    "accuracy": 0.7388888888888889,
+    "queries": [
+      472,
+      196,
+      570,
+      1372,
+      157
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 25,
+    "accuracy": 0.8222222222222222,
+    "queries": [
+      1070,
+      107,
+      1151,
+      441,
+      133
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 30,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      555,
+      130,
+      169,
+      763,
+      23
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 35,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      33,
+      779,
+      885,
+      188,
+      662
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 40,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      1405,
+      232,
+      597,
+      1395,
+      93
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 45,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      575,
+      790,
+      389,
+      1335,
+      1365
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 3,
+    "budget": 50,
+    "accuracy": 0.9027777777777778,
+    "queries": [
+      880,
+      955,
+      34,
+      417,
+      832
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 10,
+    "accuracy": 0.7416666666666667,
+    "queries": [
+      1148,
+      835,
+      1246,
+      256,
+      1158,
+      122,
+      56,
+      259,
+      135,
+      338
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 15,
+    "accuracy": 0.8444444444444444,
+    "queries": [
+      684,
+      563,
+      1307,
+      34,
+      390
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 20,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      73,
+      36,
+      864,
+      1021,
+      925
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 25,
+    "accuracy": 0.8666666666666667,
+    "queries": [
+      1074,
+      407,
+      1072,
+      880,
+      710
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 30,
+    "accuracy": 0.9416666666666667,
+    "queries": [
+      335,
+      810,
+      1262,
+      532,
+      164
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 35,
+    "accuracy": 0.9527777777777777,
+    "queries": [
+      147,
+      893,
+      108,
+      371,
+      196
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 40,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      1340,
+      700,
+      830,
+      568,
+      1032
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 45,
+    "accuracy": 0.95,
+    "queries": [
+      186,
+      57,
+      1098,
+      885,
+      567
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 3,
+    "budget": 50,
+    "accuracy": 0.9638888888888889,
+    "queries": [
+      874,
+      1300,
+      1001,
+      585,
+      694
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 10,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      1347,
+      1346,
+      1391,
+      872,
+      1037,
+      651,
+      115,
+      1398,
+      731,
+      1260
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 15,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      1350,
+      1261,
+      1038,
+      732,
+      1436
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 20,
+    "accuracy": 0.9083333333333333,
+    "queries": [
+      895,
+      402,
+      1147,
+      865,
+      535
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 25,
+    "accuracy": 0.9166666666666666,
+    "queries": [
+      85,
+      311,
+      775,
+      1291,
+      480
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 30,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      1125,
+      1411,
+      1380,
+      527,
+      1331
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 35,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      431,
+      837,
+      659,
+      251,
+      868
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 40,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      949,
+      743,
+      709,
+      128,
+      188
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 45,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      497,
+      1262,
+      285,
+      516,
+      1371
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 4,
+    "budget": 50,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      831,
+      763,
+      1341,
+      1282,
+      915
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 10,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      1347,
+      1346,
+      1391,
+      872,
+      1037,
+      651,
+      115,
+      1398,
+      731,
+      1260
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 15,
+    "accuracy": 0.9138888888888889,
+    "queries": [
+      900,
+      366,
+      21,
+      303,
+      1340
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 20,
+    "accuracy": 0.9222222222222223,
+    "queries": [
+      1310,
+      621,
+      567,
+      936,
+      1262
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 25,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      178,
+      560,
+      773,
+      142,
+      558
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 30,
+    "accuracy": 0.8944444444444445,
+    "queries": [
+      422,
+      196,
+      515,
+      604,
+      427
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 35,
+    "accuracy": 0.9444444444444444,
+    "queries": [
+      880,
+      860,
+      411,
+      1146,
+      1051
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 40,
+    "accuracy": 0.9305555555555556,
+    "queries": [
+      776,
+      514,
+      955,
+      1376,
+      1321
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 45,
+    "accuracy": 0.9583333333333334,
+    "queries": [
+      599,
+      447,
+      67,
+      1421,
+      185
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Margin",
+    "seed": 4,
+    "budget": 50,
+    "accuracy": 0.9583333333333334,
+    "queries": [
+      445,
+      1372,
+      201,
+      163,
+      986
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 10,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      1347,
+      1346,
+      1391,
+      872,
+      1037,
+      651,
+      115,
+      1398,
+      731,
+      1260
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 15,
+    "accuracy": 0.7666666666666667,
+    "queries": [
+      575,
+      1127,
+      790,
+      816,
+      196
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 20,
+    "accuracy": 0.8222222222222222,
+    "queries": [
+      549,
+      959,
+      845,
+      997,
+      107
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 25,
+    "accuracy": 0.8444444444444444,
+    "queries": [
+      605,
+      1299,
+      472,
+      675,
+      1011
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 30,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      108,
+      313,
+      1051,
+      544,
+      514
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 35,
+    "accuracy": 0.8944444444444445,
+    "queries": [
+      1231,
+      880,
+      65,
+      324,
+      130
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 40,
+    "accuracy": 0.8916666666666667,
+    "queries": [
+      33,
+      142,
+      358,
+      776,
+      1105
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 45,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      838,
+      1329,
+      181,
+      1239,
+      401
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 4,
+    "budget": 50,
+    "accuracy": 0.9388888888888889,
+    "queries": [
+      351,
+      578,
+      1222,
+      1352,
+      1284
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 10,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      1347,
+      1346,
+      1391,
+      872,
+      1037,
+      651,
+      115,
+      1398,
+      731,
+      1260
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 15,
+    "accuracy": 0.85,
+    "queries": [
+      925,
+      1042,
+      1028,
+      400,
+      386
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 20,
+    "accuracy": 0.8527777777777777,
+    "queries": [
+      164,
+      32,
+      407,
+      165,
+      880
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 25,
+    "accuracy": 0.8833333333333333,
+    "queries": [
+      1334,
+      794,
+      8,
+      19,
+      74
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 30,
+    "accuracy": 0.8916666666666667,
+    "queries": [
+      790,
+      803,
+      959,
+      544,
+      204
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 35,
+    "accuracy": 0.8777777777777778,
+    "queries": [
+      528,
+      358,
+      1375,
+      830,
+      459
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 40,
+    "accuracy": 0.8888888888888888,
+    "queries": [
+      1104,
+      807,
+      534,
+      1151,
+      36
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 45,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      34,
+      845,
+      1105,
+      169,
+      178
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 4,
+    "budget": 50,
+    "accuracy": 0.9138888888888889,
+    "queries": [
+      1021,
+      26,
+      483,
+      425,
+      741
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 10,
+    "accuracy": 0.5777777777777777,
+    "queries": [
+      1150,
+      903,
+      1406,
+      410,
+      738,
+      957,
+      77,
+      671,
+      1156,
+      32
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 15,
+    "accuracy": 0.8,
+    "queries": [
+      1161,
+      1154,
+      961,
+      673,
+      33
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 20,
+    "accuracy": 0.8194444444444444,
+    "queries": [
+      397,
+      548,
+      818,
+      584,
+      79
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 25,
+    "accuracy": 0.825,
+    "queries": [
+      274,
+      214,
+      936,
+      1078,
+      1432
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 30,
+    "accuracy": 0.8138888888888889,
+    "queries": [
+      1288,
+      1215,
+      1144,
+      255,
+      1394
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 35,
+    "accuracy": 0.8722222222222222,
+    "queries": [
+      969,
+      1376,
+      951,
+      89,
+      948
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 40,
+    "accuracy": 0.8694444444444445,
+    "queries": [
+      94,
+      975,
+      268,
+      533,
+      1259
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 45,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      440,
+      1283,
+      1268,
+      1251,
+      776
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 5,
+    "budget": 50,
+    "accuracy": 0.8611111111111112,
+    "queries": [
+      717,
+      479,
+      54,
+      1,
+      623
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 10,
+    "accuracy": 0.5777777777777777,
+    "queries": [
+      1150,
+      903,
+      1406,
+      410,
+      738,
+      957,
+      77,
+      671,
+      1156,
+      32
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 15,
+    "accuracy": 0.6416666666666667,
+    "queries": [
+      595,
+      611,
+      1376,
+      916,
+      116
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 20,
+    "accuracy": 0.825,
+    "queries": [
+      243,
+      1075,
+      1401,
+      1035,
+      537
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 25,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      1403,
+      251,
+      451,
+      585,
+      416
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 30,
+    "accuracy": 0.8722222222222222,
+    "queries": [
+      575,
+      1083,
+      161,
+      292,
+      1431
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 35,
+    "accuracy": 0.8861111111111111,
+    "queries": [
+      44,
+      1038,
+      768,
+      1214,
+      113
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 40,
+    "accuracy": 0.8944444444444445,
+    "queries": [
+      64,
+      377,
+      762,
+      909,
+      361
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 45,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      246,
+      254,
+      796,
+      501,
+      42
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Margin",
+    "seed": 5,
+    "budget": 50,
+    "accuracy": 0.9111111111111111,
+    "queries": [
+      542,
+      298,
+      86,
+      1427,
+      429
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 10,
+    "accuracy": 0.5777777777777777,
+    "queries": [
+      1150,
+      903,
+      1406,
+      410,
+      738,
+      957,
+      77,
+      671,
+      1156,
+      32
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 15,
+    "accuracy": 0.6083333333333333,
+    "queries": [
+      119,
+      1128,
+      1075,
+      565,
+      321
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 20,
+    "accuracy": 0.7166666666666667,
+    "queries": [
+      962,
+      1261,
+      606,
+      916,
+      1098
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 25,
+    "accuracy": 0.7138888888888889,
+    "queries": [
+      280,
+      1135,
+      1249,
+      955,
+      1388
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 30,
+    "accuracy": 0.7388888888888889,
+    "queries": [
+      116,
+      976,
+      549,
+      375,
+      64
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 35,
+    "accuracy": 0.8027777777777778,
+    "queries": [
+      943,
+      1284,
+      1431,
+      496,
+      546
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 40,
+    "accuracy": 0.9055555555555556,
+    "queries": [
+      880,
+      1206,
+      1069,
+      740,
+      151
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 45,
+    "accuracy": 0.9222222222222223,
+    "queries": [
+      35,
+      246,
+      472,
+      50,
+      232
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 5,
+    "budget": 50,
+    "accuracy": 0.9361111111111111,
+    "queries": [
+      540,
+      390,
+      273,
+      251,
+      1064
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 10,
+    "accuracy": 0.5777777777777777,
+    "queries": [
+      1150,
+      903,
+      1406,
+      410,
+      738,
+      957,
+      77,
+      671,
+      1156,
+      32
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 15,
+    "accuracy": 0.7111111111111111,
+    "queries": [
+      417,
+      511,
+      710,
+      925,
+      389
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 20,
+    "accuracy": 0.7277777777777777,
+    "queries": [
+      507,
+      1330,
+      164,
+      1268,
+      1254
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 25,
+    "accuracy": 0.7722222222222223,
+    "queries": [
+      830,
+      810,
+      806,
+      407,
+      880
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 30,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      1031,
+      36,
+      155,
+      1303,
+      532
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 35,
+    "accuracy": 0.875,
+    "queries": [
+      19,
+      959,
+      804,
+      496,
+      201
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 40,
+    "accuracy": 0.8805555555555555,
+    "queries": [
+      1384,
+      876,
+      816,
+      1024,
+      1093
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 45,
+    "accuracy": 0.9027777777777778,
+    "queries": [
+      1098,
+      104,
+      590,
+      465,
+      57
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 5,
+    "budget": 50,
+    "accuracy": 0.9277777777777778,
+    "queries": [
+      137,
+      1170,
+      714,
+      12,
+      675
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 10,
+    "accuracy": 0.6416666666666667,
+    "queries": [
+      646,
+      635,
+      537,
+      740,
+      1418,
+      943,
+      1354,
+      491,
+      528,
+      769
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 15,
+    "accuracy": 0.6722222222222223,
+    "queries": [
+      489,
+      637,
+      1359,
+      743,
+      773
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 20,
+    "accuracy": 0.6638888888888889,
+    "queries": [
+      1414,
+      970,
+      909,
+      264,
+      610
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 25,
+    "accuracy": 0.7305555555555555,
+    "queries": [
+      886,
+      173,
+      647,
+      73,
+      1271
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 30,
+    "accuracy": 0.7166666666666667,
+    "queries": [
+      841,
+      1186,
+      1103,
+      1128,
+      1401
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 35,
+    "accuracy": 0.7444444444444445,
+    "queries": [
+      1071,
+      1217,
+      785,
+      780,
+      616
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 40,
+    "accuracy": 0.8361111111111111,
+    "queries": [
+      823,
+      1229,
+      1089,
+      709,
+      262
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 45,
+    "accuracy": 0.8444444444444444,
+    "queries": [
+      1361,
+      196,
+      1241,
+      671,
+      305
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Random",
+    "seed": 6,
+    "budget": 50,
+    "accuracy": 0.8388888888888889,
+    "queries": [
+      448,
+      1165,
+      591,
+      1273,
+      604
+    ],
+    "iterations": 58
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 10,
+    "accuracy": 0.6416666666666667,
+    "queries": [
+      646,
+      635,
+      537,
+      740,
+      1418,
+      943,
+      1354,
+      491,
+      528,
+      769
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 15,
+    "accuracy": 0.775,
+    "queries": [
+      602,
+      680,
+      1239,
+      773,
+      875
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 20,
+    "accuracy": 0.8138888888888889,
+    "queries": [
+      972,
+      878,
+      826,
+      346,
+      573
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 25,
+    "accuracy": 0.9138888888888889,
+    "queries": [
+      1362,
+      1262,
+      389,
+      198,
+      358
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 30,
+    "accuracy": 0.9083333333333333,
+    "queries": [
+      1159,
+      766,
+      1365,
+      251,
+      1385
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 35,
+    "accuracy": 0.9194444444444444,
+    "queries": [
+      1070,
+      765,
+      1422,
+      125,
+      1298
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 40,
+    "accuracy": 0.9277777777777778,
+    "queries": [
+      334,
+      808,
+      599,
+      670,
+      27
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 45,
+    "accuracy": 0.9305555555555556,
+    "queries": [
+      559,
+      959,
+      464,
+      1090,
+      91
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Margin",
+    "seed": 6,
+    "budget": 50,
+    "accuracy": 0.9277777777777778,
+    "queries": [
+      201,
+      1167,
+      359,
+      340,
+      721
+    ],
+    "iterations": 57
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 10,
+    "accuracy": 0.6416666666666667,
+    "queries": [
+      646,
+      635,
+      537,
+      740,
+      1418,
+      943,
+      1354,
+      491,
+      528,
+      769
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 15,
+    "accuracy": 0.6166666666666667,
+    "queries": [
+      1239,
+      1375,
+      570,
+      79,
+      959
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 20,
+    "accuracy": 0.7083333333333334,
+    "queries": [
+      1430,
+      1165,
+      864,
+      763,
+      668
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 25,
+    "accuracy": 0.8027777777777778,
+    "queries": [
+      886,
+      214,
+      384,
+      1182,
+      1429
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 30,
+    "accuracy": 0.8138888888888889,
+    "queries": [
+      1196,
+      434,
+      230,
+      929,
+      1257
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 35,
+    "accuracy": 0.8305555555555556,
+    "queries": [
+      880,
+      196,
+      35,
+      1142,
+      285
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 40,
+    "accuracy": 0.8833333333333333,
+    "queries": [
+      845,
+      648,
+      832,
+      130,
+      1011
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 45,
+    "accuracy": 0.9083333333333333,
+    "queries": [
+      246,
+      468,
+      1098,
+      952,
+      556
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Entropy",
+    "seed": 6,
+    "budget": 50,
+    "accuracy": 0.9194444444444444,
+    "queries": [
+      337,
+      156,
+      1352,
+      172,
+      1232
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 10,
+    "accuracy": 0.6416666666666667,
+    "queries": [
+      646,
+      635,
+      537,
+      740,
+      1418,
+      943,
+      1354,
+      491,
+      528,
+      769
+    ],
+    "iterations": 51
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 15,
+    "accuracy": 0.7277777777777777,
+    "queries": [
+      971,
+      1165,
+      19,
+      28,
+      36
+    ],
+    "iterations": 52
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 20,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      73,
+      1174,
+      443,
+      1403,
+      570
+    ],
+    "iterations": 53
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 25,
+    "accuracy": 0.8194444444444444,
+    "queries": [
+      1072,
+      892,
+      780,
+      1142,
+      1150
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 30,
+    "accuracy": 0.8416666666666667,
+    "queries": [
+      125,
+      407,
+      880,
+      557,
+      246
+    ],
+    "iterations": 54
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 35,
+    "accuracy": 0.85,
+    "queries": [
+      1420,
+      575,
+      1076,
+      408,
+      1028
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 40,
+    "accuracy": 0.8972222222222223,
+    "queries": [
+      3,
+      386,
+      1167,
+      1373,
+      1268
+    ],
+    "iterations": 55
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 45,
+    "accuracy": 0.9194444444444444,
+    "queries": [
+      690,
+      91,
+      803,
+      544,
+      435
+    ],
+    "iterations": 56
+  },
+  {
+    "method": "Diversity",
+    "seed": 6,
+    "budget": 50,
+    "accuracy": 0.9166666666666666,
+    "queries": [
+      810,
+      357,
+      691,
+      130,
+      164
+    ],
+    "iterations": 56
+  }
+]
