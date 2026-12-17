@@ -31,15 +31,15 @@ def report(y: np.ndarray, pred: np.ndarray) -> dict:
         for j in range(i + 1, 10)
         if cm[i, j] + cm[j, i]
     ]
-    return dict(
-        accuracy=float(tp.sum() / len(y)),
-        correct=int(tp.sum()),
-        incorrect=int(len(y) - tp.sum()),
-        confusion=cm.tolist(),
-        support=support.tolist(),
-        columns=["precision", "recall", "f1"],
-        per_class=scores.tolist(),
-        macro=scores.mean(0).tolist(),
-        weighted=np.average(scores, axis=0, weights=support).tolist(),
-        pairs=sorted(pairs, reverse=True),
-    )
+    return {
+        "accuracy": float(tp.sum() / len(y)),
+        "correct": int(tp.sum()),
+        "incorrect": int(len(y) - tp.sum()),
+        "confusion": cm.tolist(),
+        "support": support.tolist(),
+        "columns": ["precision", "recall", "f1"],
+        "per_class": scores.tolist(),
+        "macro": scores.mean(0).tolist(),
+        "weighted": np.average(scores, axis=0, weights=support).tolist(),
+        "pairs": sorted(pairs, reverse=True),
+    }

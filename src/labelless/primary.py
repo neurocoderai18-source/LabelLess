@@ -1,10 +1,11 @@
 import numpy as np
-from .dataset import data, balanced
-from .graph import graph, distances
-from .model import spread, FIXED, probabilities
-from .metrics import report
-from .optimisation import validate
+
 from .config_run import save
+from .dataset import balanced, data
+from .graph import distances, graph
+from .metrics import report
+from .model import FIXED, probabilities, spread
+from .optimisation import validate
 
 
 def primary(run: dict) -> dict:
@@ -12,7 +13,7 @@ def primary(run: dict) -> dict:
     labels, groups = balanced(y, 50, run["seed"])
     d = distances(x)
     hidden = np.flatnonzero(labels < 0)
-    out = dict(seed=run["seed"], labelled=groups.tolist(), trials=run["trials"])
+    out = {"seed": run["seed"], "labelled": groups.tolist(), "trials": run["trials"]}
     for version, g in [("V1", 0.001), ("V2", FIXED), ("V3", run["gamma"])]:
         s = graph(d, g)
         f, h = spread(s, labels)
@@ -28,11 +29,11 @@ def primary(run: dict) -> dict:
         )
         print(version, g, result["accuracy"], len(h), flush=True)
     out["sensitivity"] = {}
-    for key, grid in dict(
-        alpha=[0.2, 0.4, 0.6, 0.8, 0.9, 0.95],
-        tol=[1e-2, 1e-4, 1e-6, 1e-8, 1e-10],
-        limit=[5, 10, 20, 50, 75, 100, 1000],
-    ).items():
+    for key, grid in {
+        "alpha": [0.2, 0.4, 0.6, 0.8, 0.9, 0.95],
+        "tol": [1e-2, 1e-4, 1e-6, 1e-8, 1e-10],
+        "limit": [5, 10, 20, 50, 75, 100, 1000],
+    }.items():
         rows = []
         for v in grid:
             try:
@@ -40,7 +41,7 @@ def primary(run: dict) -> dict:
             except RuntimeError:
                 if key != "limit":
                     raise
-                rows.append(dict(value=v, accuracy=None))
+                rows.append({"value": v, "accuracy": None})
         out["sensitivity"][key] = rows
     save("primary", out)
     return out

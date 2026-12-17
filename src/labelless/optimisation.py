@@ -1,7 +1,8 @@
 import numpy as np
-from .graph import graph, distances
-from .model import spread, probabilities
-from .dataset import data, balanced
+
+from .dataset import balanced, data
+from .graph import distances, graph
+from .model import probabilities, spread
 
 GAMMAS = np.geomspace(0.001, 0.032, 11)
 
@@ -30,7 +31,7 @@ def validate(s: np.ndarray, labels: np.ndarray, groups: np.ndarray, **params) ->
         hits += int((p.argmax(1) == labels[val]).sum())
         losses.append(loss(p, labels[val]))
         steps.append(len(h))
-    return dict(accuracy=hits / 50, loss=float(np.mean(losses)), steps=max(steps))
+    return {"accuracy": hits / 50, "loss": float(np.mean(losses)), "steps": max(steps)}
 
 
 def tune(held: bool, seed: int) -> dict:
@@ -41,4 +42,4 @@ def tune(held: bool, seed: int) -> dict:
         dict(gamma=float(g), **validate(graph(d, g), labels, groups)) for g in GAMMAS
     ]
     best = min(trials, key=lambda r: (-r["accuracy"], r["loss"]))
-    return dict(held=held, seed=seed, gamma=best["gamma"], trials=trials)
+    return {"held": held, "seed": seed, "gamma": best["gamma"], "trials": trials}

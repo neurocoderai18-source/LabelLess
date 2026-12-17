@@ -1,5 +1,6 @@
 import numpy as np
 from numpy import ndarray
+
 from .graph import distances
 
 ALPHA = 0.8

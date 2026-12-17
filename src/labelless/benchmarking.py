@@ -1,12 +1,14 @@
 import tracemalloc
 from time import perf_counter
+
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.semi_supervised import LabelSpreading
-from .dataset import data, balanced, BUDGETS
-from .graph import graph, distances
-from .model import spread, extend, ALPHA, LIMIT, TOL, FIXED
+
 from .config_run import save
+from .dataset import BUDGETS, balanced, data
+from .graph import distances, graph
+from .model import ALPHA, FIXED, LIMIT, TOL, extend, spread
 
 
 def measure(
@@ -38,13 +40,13 @@ def measure(
         peak = tracemalloc.get_traced_memory()[1]
     finally:
         tracemalloc.stop()
-    return pred, dict(
-        model=model,
-        fit_ms=1000 * (fitted - start),
-        predict_ms=1000 * (end - fitted),
-        peak_mib=peak / 2**20,
-        iterations=steps,
-    )
+    return pred, {
+        "model": model,
+        "fit_ms": 1000 * (fitted - start),
+        "predict_ms": 1000 * (end - fitted),
+        "peak_mib": peak / 2**20,
+        "iterations": steps,
+    }
 
 
 def benchmark(tuned: list) -> list:

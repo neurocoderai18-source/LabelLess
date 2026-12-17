@@ -1,8 +1,9 @@
 import numpy as np
-from .model import spread, extend, probabilities, FIXED
-from .graph import distances, graph
-from .dataset import data
+
 from .config_run import save
+from .dataset import data
+from .graph import distances, graph
+from .model import FIXED, extend, probabilities, spread
 
 STRATEGIES = ("Random", "Margin", "Entropy", "Diversity")
 
@@ -58,14 +59,14 @@ def active(seeds: tuple) -> list:
                 f, h = spread(s, labels)
                 pred = extend(test, x, f, FIXED).argmax(1)
                 rows.append(
-                    dict(
-                        method=method,
-                        seed=seed,
-                        budget=budget,
-                        accuracy=float(np.mean(pred == answers)),
-                        queries=batch.tolist(),
-                        iterations=len(h),
-                    )
+                    {
+                        "method": method,
+                        "seed": seed,
+                        "budget": budget,
+                        "accuracy": float(np.mean(pred == answers)),
+                        "queries": batch.tolist(),
+                        "iterations": len(h),
+                    }
                 )
                 if budget < 50:
                     batch = query(method, d, probabilities(f), labels >= 0, rng, 5)
